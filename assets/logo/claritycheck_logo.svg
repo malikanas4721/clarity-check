@@ -1,0 +1,23 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(240)">
+      <stop stop-color="#2EE9FF"/>
+      <stop offset="0.55" stop-color="#6A5BFF"/>
+      <stop offset="1" stop-color="#FF4FD8"/>
+    </radialGradient>
+    <linearGradient id="g2" x1="128" y1="112" x2="400" y2="408" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2EE9FF"/>
+      <stop offset="0.5" stop-color="#6A5BFF"/>
+      <stop offset="1" stop-color="#FF4FD8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="48" y="48" width="416" height="416" rx="120" fill="#070A1A"/>
+  <circle cx="256" cy="256" r="164" stroke="url(#g1)" stroke-width="22" opacity="0.95"/>
+  <circle cx="256" cy="256" r="128" stroke="url(#g1)" stroke-width="6" opacity="0.25"/>
+
+  <path d="M204 266.5L240 302L322 220" stroke="url(#g2)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="372" cy="162" r="8" fill="#2EE9FF" opacity="0.9"/>
+  <circle cx="146" cy="190" r="6" fill="#FF4FD8" opacity="0.85"/>
+  <circle cx="170" cy="352" r="5" fill="#6A5BFF" opacity="0.9"/>
+</svg>
